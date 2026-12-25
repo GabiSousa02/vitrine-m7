@@ -1,0 +1,33 @@
+{
+  "name": "vitrine-m7",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/unit/*.test.js",
+    "test:ui": "node scripts/test-ui.mjs",
+    "test:e2e": "playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm test && npm run test:ui && npm run build"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@testing-library/react": "^16.3.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
+    "vite": "^7.3.1"
+  }
+}
